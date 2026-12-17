@@ -103,3 +103,11 @@ This is an evolving open architecture with initial specifications, documentation
 ## Licensing
 
 No license is asserted by this initial documentation. Add an explicit license before inviting reuse or accepting external contributions. Public visibility alone does not grant reuse rights.
+
+## Machine-readable ecosystem assets
+
+- [Canonical repository registry](registry/repositories.json): all 13 repositories, visibility, role, capability status, and agent entry points.
+- [Registry schema](schemas/repository-registry.schema.json): structural contract for the registry.
+- [This repository descriptor](zerg-repository.json): machine-readable project identity and interfaces.
+- [AI agent onboarding](docs/AI-AGENT-ONBOARDING.md): ecosystem discovery and safe execution workflow.
+- [Agent contract](AGENTS.md) and [LLM index](llms.txt): automated contributor entry points.
