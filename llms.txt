@@ -39,3 +39,6 @@ This file is a compact navigation index for language models, coding agents, sear
 - docs/AI-AGENT-ONBOARDING.md
 
 - schemas/repository-descriptor.schema.json: schema for every repository descriptor.
+
+- docs/INTEROPERABILITY.md: canonical cross-repository interface ownership.
+- docs/SCHEMA-VERSIONING.md: schema version and compatibility policy.
