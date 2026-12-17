@@ -45,3 +45,7 @@ A release candidate must include:
 - documented unsupported fields and semantics.
 
 A JSON parse is not schema validation. A schema validation pass is not runtime enforcement. Compatibility claims require tests against actual producers and consumers.
+
+## Existing draft field-name exceptions
+
+The first Task Contract schema uses `contract_version`, the Handoff schema uses `handoff_version`, and the Worker Kit skill manifest uses `version`. These are existing draft conventions and are recorded as such in the schema catalog. Do not silently rename them. A future unification onto `schema_version` requires a versioned breaking change and explicit migration guidance.
