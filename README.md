@@ -111,4 +111,6 @@ No license is asserted by this initial documentation. Add an explicit license be
 - [Repository descriptor schema](schemas/repository-descriptor.schema.json): contract for every repository-local descriptor.
 - [This repository descriptor](zerg-repository.json): machine-readable project identity and interfaces.
 - [AI agent onboarding](docs/AI-AGENT-ONBOARDING.md): ecosystem discovery and safe execution workflow.
+- [Interoperability map](docs/INTEROPERABILITY.md): canonical interface ownership and cross-repository data flow.
+- [Schema versioning](docs/SCHEMA-VERSIONING.md): compatibility and release rules.
 - [Agent contract](AGENTS.md) and [LLM index](llms.txt): automated contributor entry points.
