@@ -229,6 +229,15 @@
       "declared_contract_version": "0.1.0",
       "example_path": "tests/fixtures/verification-receipt.schema-valid-only.json",
       "example_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/tests/fixtures/verification-receipt.schema-valid-only.json"
+    },
+    {
+      "repository": "ZERG-SAFE-WORKSPACES",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "schema_path": "src/zerg_workspaces/schemas/workspace-manifest.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/src/zerg_workspaces/schemas/workspace-manifest.schema.json",
+      "declared_contract_version": "0.2.0",
+      "example_path": "tests/fixtures/workspace-manifest.schema-valid-only.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/tests/fixtures/workspace-manifest.schema-valid-only.json"
     }
   ],
   "rules": [
