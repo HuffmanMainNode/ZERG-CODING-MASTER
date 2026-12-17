@@ -68,15 +68,15 @@ Threats include prompt injection, untrusted repository instructions, credential 
 
 A Git worktree is not a sandbox. A hash is not proof of authorship or truth. JSON Schema validation is not runtime permission enforcement.
 
-## Repository documentation contract
+## AI-agent and machine discovery
 
-Every specialist repository should provide:
-- a technically complete README with scope, architecture, interfaces, data flow, invariants, threat model, operational status, limitations, and roadmap;
-- `AGENTS.md` with instructions for AI coding agents;
-- `llms.txt` with a concise machine-readable navigation index;
-- schemas and synthetic examples for stable data boundaries;
-- architecture decision records for consequential design choices;
-- validation instructions and tests that distinguish specified from implemented behavior.
+- [AI Agent Onboarding](docs/AI-AGENT-ONBOARDING.md): first-contact sequence and execution rules.
+- [AGENTS.md](AGENTS.md): repository-level operating contract.
+- [llms.txt](llms.txt): compact language-model navigation.
+- [Repository Registry](registry/repositories.json): canonical machine-readable ecosystem map.
+- [Repository Descriptor](zerg-repository.json): machine-readable description of this repository.
+
+Each specialist repository publishes the same four entry points: README.md, AGENTS.md, llms.txt, and zerg-repository.json. The registry is descriptive metadata, not an authorization grant.
 
 ## Capability and maturity reporting
 
