@@ -33,6 +33,8 @@ Zerg Coding turns those failure modes into explicit system requirements. The cen
 | Lifecycle history | Checkpoints, lineage, recovery, retirement | [Continuity Center](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) |
 | Public workflow research | Source-linked case study, not official protocols | [xQc Profile](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) |
 
+For a single-clone public distribution of the independently maintained components, see [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM). It maintains synchronized public source snapshots and cross-component integration material; upstream component repositories remain authoritative.
+
 The [private engineering master](https://github.com/HuffmanMainNode/ZERG-CODING-PRIVATE-MASTER) is an internal continuity repository and is intentionally not part of the public implementation surface.
 
 ## System invariants
