@@ -108,6 +108,7 @@ No license is asserted by this initial documentation. Add an explicit license be
 
 - [Canonical repository registry](registry/repositories.json): all 13 repositories, visibility, role, capability status, and agent entry points.
 - [Registry schema](schemas/repository-registry.schema.json): structural contract for the registry.
+- [Repository descriptor schema](schemas/repository-descriptor.schema.json): contract for every repository-local descriptor.
 - [This repository descriptor](zerg-repository.json): machine-readable project identity and interfaces.
 - [AI agent onboarding](docs/AI-AGENT-ONBOARDING.md): ecosystem discovery and safe execution workflow.
 - [Agent contract](AGENTS.md) and [LLM index](llms.txt): automated contributor entry points.
