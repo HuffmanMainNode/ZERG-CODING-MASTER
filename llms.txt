@@ -42,3 +42,6 @@ This file is a compact navigation index for language models, coding agents, sear
 
 - docs/INTEROPERABILITY.md: canonical cross-repository interface ownership.
 - docs/SCHEMA-VERSIONING.md: schema version and compatibility policy.
+
+- registry/schemas.json: canonical public schema and fixture index.
+- schemas/schema-catalog.schema.json: schema for the schema catalog.
