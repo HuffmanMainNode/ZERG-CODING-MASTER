@@ -115,4 +115,5 @@ No license is asserted by this initial documentation. Add an explicit license be
 - [AI agent onboarding](docs/AI-AGENT-ONBOARDING.md): ecosystem discovery and safe execution workflow.
 - [Interoperability map](docs/INTEROPERABILITY.md): canonical interface ownership and cross-repository data flow.
 - [Schema versioning](docs/SCHEMA-VERSIONING.md): compatibility and release rules.
+- [Implementation roadmap](docs/IMPLEMENTATION-ROADMAP.md): staged build sequence and acceptance gates.
 - [Agent contract](AGENTS.md) and [LLM index](llms.txt): automated contributor entry points.
