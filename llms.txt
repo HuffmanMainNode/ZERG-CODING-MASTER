@@ -45,3 +45,5 @@ This file is a compact navigation index for language models, coding agents, sear
 
 - registry/schemas.json: canonical public schema and fixture index.
 - schemas/schema-catalog.schema.json: schema for the schema catalog.
+
+- docs/IMPLEMENTATION-ROADMAP.md: staged implementation order and measurable acceptance criteria.
