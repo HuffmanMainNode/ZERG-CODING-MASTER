@@ -6,6 +6,7 @@ This file is a compact navigation index for language models, coding agents, sear
 
 ## Start here
 - README.md: ecosystem definition, repository map, invariants, status.
+- ZERG-CODING-ECOSYSTEM: unified public distribution with synchronized component snapshots.
 - AGENTS.md: repository-level agent operating contract.
 - docs/AI-AGENT-ONBOARDING.md: first-contact and execution protocol.
 - registry/repositories.json: canonical machine-readable repository registry.
