@@ -220,6 +220,15 @@
       "declared_contract_version": "0.1.0",
       "example_path": "examples/retirement-record.example.json",
       "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/retirement-record.example.json"
+    },
+    {
+      "repository": "ZERG-TASK-CONTRACTS",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "schema_path": "schemas/verification-receipt.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/schemas/verification-receipt.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "tests/fixtures/verification-receipt.schema-valid-only.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/tests/fixtures/verification-receipt.schema-valid-only.json"
     }
   ],
   "rules": [
