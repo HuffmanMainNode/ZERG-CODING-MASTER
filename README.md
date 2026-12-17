@@ -74,6 +74,8 @@ A Git worktree is not a sandbox. A hash is not proof of authorship or truth. JSO
 - [AGENTS.md](AGENTS.md): repository-level operating contract.
 - [llms.txt](llms.txt): compact language-model navigation.
 - [Repository Registry](registry/repositories.json): canonical machine-readable ecosystem map.
+- [Schema Catalog](registry/schemas.json): canonical list of public schemas and example fixtures.
+- [Schema Catalog Schema](schemas/schema-catalog.schema.json): validates the catalog.
 - [Repository Descriptor](zerg-repository.json): machine-readable description of this repository.
 
 Each specialist repository publishes the same four entry points: README.md, AGENTS.md, llms.txt, and zerg-repository.json. The registry is descriptive metadata, not an authorization grant.
