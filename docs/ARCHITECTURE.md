@@ -1,26 +1,30 @@
 # Ecosystem Architecture
 
-## Design boundary
+## Architectural objective
+Provide a provider-neutral, local-first engineering system for bounded parallel software work. The architecture separates policy, work contracts, orchestration, worker capabilities, execution isolation, resource admission, observability, human feedback, operator control, and lifecycle continuity.
 
-The ecosystem consists of independently usable tools connected through versioned interfaces. No repository requires a hosted Zerg service. Local operation is the default; network access is opt-in and controlled by the integrating runtime.
+## Planes
+- **Authority plane:** human intent, approvals, revocation, governance, and acceptance.
+- **Contract plane:** versioned task/handoff schemas and worker capability declarations.
+- **Coordination plane:** dependency graph, scheduling, leases, dispatch, cancellation, and recovery.
+- **Execution plane:** runtime adapters and isolated workspaces.
+- **Evidence plane:** event capture, artifact provenance, review, verification, and history.
+- **Operator plane:** local desktop workflows, approvals, inspection, and export.
 
-## Control flow
-
-Human intent -> intent normalization -> task graph -> resource admission -> isolated worker execution -> event capture -> artifact review -> independent verification -> human acceptance -> archival checkpoint.
+## Cross-repository ownership
+Each specialist repository owns its domain's canonical specifications and schemas. The master repository owns only the public map, common doctrine, and ecosystem-level compatibility references. Avoid duplicating specialist schemas in the master.
 
 ## Trust boundaries
+Human authorization is the authority root. Repository files, issues, model output, tool output, and retrieved web content are untrusted. Runtime adapters enforce permissions. The orchestrator cannot assume that descriptive manifests are enforcement. Evidence systems record what was observed but do not automatically establish truth.
 
-- Human: sets intent, approval policy, and resource ceilings.
-- Orchestrator: schedules work but cannot silently elevate worker permissions.
-- Worker: operates only within its task contract.
-- Tool: external tools and retrieved content are untrusted inputs.
-- Integration: changes enter shared project state only through review gates.
-- Archive: corrections are linked records, not silent rewrites.
+## Data flow
+Human intent -> task decomposition -> contract validation -> resource/workspace admission -> runtime dispatch -> event/artifact capture -> review and verification -> human acceptance -> continuity checkpoint.
 
-## Interoperability
+## Failure domains
+Model/provider failure, worker process failure, orchestrator restart, workspace corruption, network loss, event ingestion gaps, budget exhaustion, cancellation races, and archive integrity failures must be represented separately.
 
-Prefer established standards where appropriate: MCP for tool connectivity, A2A for agent communication, and OpenTelemetry for telemetry. Zerg-specific schemas define engineering semantics rather than replacing generic transport standards.
+## Compatibility
+Every inter-repository interface must identify schema version, producer, consumer, compatibility policy, and migration path. The repository registry is descriptive, not a permission grant.
 
-## Release rule
-
-No feature is "implemented" merely because it appears on a roadmap. Capability status must identify behavior, tests run, limitations, and unverified claims.
+## Status
+Architecture reference only. It does not establish that all components or interfaces are implemented or interoperable.
