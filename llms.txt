@@ -37,3 +37,5 @@ This file is a compact navigation index for language models, coding agents, sear
 - registry/repositories.json
 - schemas/repository-registry.schema.json
 - docs/AI-AGENT-ONBOARDING.md
+
+- schemas/repository-descriptor.schema.json: schema for every repository descriptor.
