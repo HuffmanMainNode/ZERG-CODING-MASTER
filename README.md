@@ -1,41 +1,105 @@
 # Zerg Coding Ecosystem
 
-**Public master index and governance repository** | Maintainer: HuffmanMainNode
+**A human-governed engineering discipline and open architecture for parallel AI software development.**  
+Maintainer namespace: `HuffmanMainNode` · Specification family: ZCS · Current phase: architecture and schema foundations
 
-Zerg Coding is a human-governed, multi-agent software engineering discipline. Projects are decomposed into bounded work units and assigned to multiple AI or computational workers operating concurrently under shared contracts, project state, coordination rules, resource limits, and verification requirements.
+## Executive overview
 
-The term is motivated by public demonstrations of swarm-oriented AI coding, including xQc's use of the word "Zerg." This project does not claim xQc invented multi-agent development or endorses this ecosystem. The aim is to study the emerging workflow and engineer interoperable standards around it.
+Zerg Coding defines how multiple AI or computational workers can safely contribute to one software project at the same time. It decomposes project intent into bounded, machine-readable tasks; assigns workers under explicit permissions and resource limits; preserves shared project state; isolates changes; records execution evidence; and requires verification before contributions become accepted project state.
 
-## Repository map
+It is not a particular agent framework, model, provider, prompt, user interface, or agent count. It is the engineering discipline governing coordination, authority, continuity, evidence, integration, and resource use.
 
-- [Standard](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD): normative definitions, lifecycle, roles, and conformance.
-- [Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS): machine-readable tasks, permissions, budgets, and evidence.
-- [Hive Core](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE): local orchestration, scheduling, leases, and recovery.
-- [Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT): portable specialist skills and worker manifests.
-- [Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY): event ledger, task timelines, and truthful progress.
-- [Safe Workspaces](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES): isolation, file ownership, patch review, and rollback.
-- [Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR): concurrency, compute, provider limits, and cost.
-- [Feedback Engine](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE): human feedback, playtests, and correction loops.
-- [Zerg Studio](https://github.com/HuffmanMainNode/ZERG-STUDIO): local-first desktop command center.
-- [xQc Profile](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE): unofficial, source-linked workflow research.
+The project studies emerging public swarm-coding workflows, including xQc's public use of the term "Zerg." It does not claim xQc invented multi-agent development or endorses this project. See the separate research repository for source-linked observations and provenance.
 
-Proposed lifecycle extension: [ZERG-AGENT-CONTINUITY-CENTER](https://github.com/new?name=ZERG-AGENT-CONTINUITY-CENTER&description=Agent%20recovery%2C%20retirement%2C%20provenance%2C%20and%20permanent%20history%20preservation%20for%20Zerg%20Coding.&visibility=public).
+## Why this ecosystem exists
 
-## Foundational doctrine
+Parallel workers can explore alternatives, implement independent components, review code, and shorten feedback loops. Without controls, the same parallelism creates duplicated work, conflicting edits, prompt-injection exposure, context divergence, secret leakage, runaway compute, untraceable changes, and false completion claims.
 
-1. Human authority is explicit and revocable.
-2. Every worker receives a bounded, machine-readable assignment.
-3. Project state and evidence survive model and provider changes.
-4. Parallel work is admitted only when dependencies and conflict risks permit it.
-5. Completion claims are distinct from verified outcomes.
-6. Independent verification is separate from implementation.
-7. Resource consumption is bounded and observable.
-8. Failure, interruption, reassignment, and retirement preserve useful history.
-9. Retrieved content is untrusted data, not authority over the orchestrator.
-10. Consensus is not verification.
+Zerg Coding turns those failure modes into explicit system requirements. The central rule is: **a worker's claim is not an accepted result until evidence and the required review support it.**
 
-## Status and licensing
+## Architecture at a glance
 
-This is the public index for an ecosystem in initial specification and implementation. Repository existence and design documents do not certify functioning software. Each project must publish capability status, tests actually run, limitations, and release evidence.
+| Layer | Responsibility | Repository |
+|---|---|---|
+| Doctrine and governance | Definitions, normative rules, maturity | [ZCS](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) |
+| Work interface | Task, permission, budget, handoff contracts | [Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) |
+| Orchestration | Task graph, dispatch, leases, cancellation | [Hive Core](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) |
+| Worker capabilities | Portable roles and skill manifests | [Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) |
+| Evidence | Events, timelines, provenance, verification state | [Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) |
+| Change isolation | Workspaces, patch boundaries, rollback | [Safe Workspaces](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) |
+| Compute policy | Admission, budgets, backpressure, shutdown | [Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) |
+| Human correction | Feedback, playtests, regression loop | [Feedback Engine](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) |
+| Operator interface | Local-first desktop control surface | [Zerg Studio](https://github.com/HuffmanMainNode/ZERG-STUDIO) |
+| Lifecycle history | Checkpoints, lineage, recovery, retirement | [Continuity Center](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) |
+| Public workflow research | Source-linked case study, not official protocols | [xQc Profile](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) |
 
-No license is asserted by this initial documentation. Licensing is pending maintainer review; public visibility does not itself grant reuse rights.
+The [private engineering master](https://github.com/HuffmanMainNode/ZERG-CODING-PRIVATE-MASTER) is an internal continuity repository and is intentionally not part of the public implementation surface.
+
+## System invariants
+
+1. Human authority is explicit, scoped, and revocable.
+2. Every dispatched unit of work has a validated contract.
+3. Workers cannot expand their own permissions or budgets.
+4. Dependencies and write conflicts are resolved before parallel dispatch.
+5. Retrieved repository, issue, web, and user-supplied content is untrusted input, not orchestration authority.
+6. Worker claims, runtime observations, and independent verification are separate evidence classes.
+7. Unverified output remains pending and cannot silently become accepted project state.
+8. Resource limits are enforced outside model discretion.
+9. Cancellation, interruption, reassignment, and retirement preserve a traceable record.
+10. Consensus is not verification; unknown is not success.
+
+## Standard execution lifecycle
+
+`INTENT -> DECOMPOSE -> CONTRACT -> ADMIT -> DISPATCH -> EXECUTE -> CAPTURE -> REVIEW -> VERIFY -> ACCEPT/REJECT -> CHECKPOINT`
+
+Each transition must have an owner, preconditions, observable result, and failure disposition. A worker may return a patch, artifact, test report, or blocker. It cannot self-approve an integration gate.
+
+## Roles
+
+- **Commander:** human authority; sets objective, policy, budgets, approvals, and acceptance.
+- **Swarm lead:** decomposes work, manages dependencies, assigns contracts, integrates contributions, and reports uncertainty.
+- **Worker:** executes only the bounded assignment and returns artifacts plus evidence.
+- **Independent reviewer:** evaluates results without treating implementer confidence or swarm agreement as proof.
+- **Runtime adapter:** translates a contract into enforceable controls for a particular model/tool runtime.
+
+## Security model
+
+Threats include prompt injection, untrusted repository instructions, credential exposure, worker impersonation, unsafe tools, workspace collisions, supply-chain compromise, resource exhaustion, poisoned context, and fabricated completion. Controls must include least privilege, explicit trust boundaries, OS-enforced isolation, scoped secrets, immutable or append-oriented evidence, independent review, bounded retries, cancellation, and privacy-aware retention.
+
+A Git worktree is not a sandbox. A hash is not proof of authorship or truth. JSON Schema validation is not runtime permission enforcement.
+
+## Repository documentation contract
+
+Every specialist repository should provide:
+- a technically complete README with scope, architecture, interfaces, data flow, invariants, threat model, operational status, limitations, and roadmap;
+- `AGENTS.md` with instructions for AI coding agents;
+- `llms.txt` with a concise machine-readable navigation index;
+- schemas and synthetic examples for stable data boundaries;
+- architecture decision records for consequential design choices;
+- validation instructions and tests that distinguish specified from implemented behavior.
+
+## Capability and maturity reporting
+
+Use explicit labels: **PROPOSED**, **SPECIFIED**, **IMPLEMENTED**, **TESTED**, **RELEASED**. A document or schema is not an implementation. A passing schema check is not a security test. A planned adapter is not a working integration. Report exact test commands and outcomes only when run.
+
+ZCS maturity levels are proposed: ZCS-0 documented experiment; ZCS-1 contracts and authority; ZCS-2 observable execution and handoffs; ZCS-3 isolation, independent verification, recovery, and resource enforcement; ZCS-4 interoperable multi-runtime coordination tested for portability.
+
+## Local-first design constraints
+
+The ecosystem is intended to be cloneable and usable locally, with no mandatory hosted control plane and no required local LLM. Inference may be delegated to user-selected runtimes. Local state, logs, contracts, and artifacts should be inspectable and exportable. Network access must be explicit and bounded.
+
+## Current status
+
+This is an evolving open architecture with initial specifications, documentation, and schema drafts. It is not yet a complete production swarm platform. Each repository must state its own implementation and test status. No security certification, production readiness, or interoperability claim is implied.
+
+## Start here
+
+1. Read the [Zerg Coding Standard](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD).
+2. Inspect [Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) for the work boundary.
+3. Follow the [Hive Core](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) orchestration model.
+4. Review [Safe Workspaces](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) and [Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) before executing workers.
+5. Use [Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) and [Continuity Center](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) to preserve evidence and lineage.
+
+## Licensing
+
+No license is asserted by this initial documentation. Add an explicit license before inviting reuse or accepting external contributions. Public visibility alone does not grant reuse rights.
