@@ -31,6 +31,7 @@ Zerg Coding turns those failure modes into explicit system requirements. The cen
 | Human correction | Feedback, playtests, regression loop | [Feedback Engine](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) |
 | Operator interface | Local-first desktop control surface | [Zerg Studio](https://github.com/HuffmanMainNode/ZERG-STUDIO) |
 | Lifecycle history | Checkpoints, lineage, recovery, retirement | [Continuity Center](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) |
+| Open enterprise development team | Specialist work cells, fair workload, worker care, independent review, DevOps and communication gateways | [Open Distributed Agent Fabric](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) |
 | Public workflow research | Source-linked case study, not official protocols | [xQc Profile](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) |
 
 For a single-clone public distribution of the independently maintained components, see [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM). It maintains synchronized public source snapshots and cross-component integration material; upstream component repositories remain authoritative.
@@ -94,7 +95,7 @@ The ecosystem is intended to be cloneable and usable locally, with no mandatory 
 
 ## Current status
 
-This is an evolving open architecture with initial specifications, documentation, and schema drafts. It is not yet a complete production swarm platform. Each repository must state its own implementation and test status. No security certification, production readiness, or interoperability claim is implied.
+This is an evolving engineering ecosystem with normative drafts, schemas, and operational components at different maturity levels. ZERG-HIVE-CORE has a local scheduler implementation with Linux/Windows CI evidence; it is not a complete production swarm platform. The open enterprise development-team operating model is published in OPEN-DISTRIBUTED-AGENT-FABRIC, but its unified identity, adaptive scheduler, worker execution adapters, social gateways, and multi-host fabric remain unimplemented. Each repository must state its own implementation and test status. No security certification, production readiness, or interoperability claim is implied.
 
 ## Start here
 
