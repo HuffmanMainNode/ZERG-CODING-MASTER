@@ -24,7 +24,7 @@ Zerg Coding turns those failure modes into explicit system requirements. The cen
 | Doctrine and governance | Definitions, normative rules, maturity | [ZCS](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) |
 | Work interface | Task, permission, budget, handoff contracts | [Task Contracts](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) |
 | Orchestration | Task graph, dispatch, leases, cancellation | [Hive Core](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) |
-| Worker capabilities | Portable roles and skill manifests | [Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) |
+| Worker capabilities and evidence | Portable role/skill manifests plus a capability-evidence lifecycle schema | [Worker Kit](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) |
 | Evidence | Events, timelines, provenance, verification state | [Observatory](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) |
 | Change isolation | Workspaces, patch boundaries, rollback | [Safe Workspaces](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) |
 | Compute policy | Admission, budgets, backpressure, shutdown | [Resource Governor](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) |
@@ -95,7 +95,7 @@ The ecosystem is intended to be cloneable and usable locally, with no mandatory 
 
 ## Current status
 
-This is an evolving engineering ecosystem with normative drafts, schemas, and operational components at different maturity levels. ZERG-HIVE-CORE has a local scheduler implementation with Linux/Windows CI evidence; it is not a complete production swarm platform. The open enterprise development-team operating model is published in OPEN-DISTRIBUTED-AGENT-FABRIC, but its unified identity, adaptive scheduler, worker execution adapters, social gateways, and multi-host fabric remain unimplemented. Each repository must state its own implementation and test status. No security certification, production readiness, or interoperability claim is implied.
+This is an evolving engineering ecosystem with normative drafts, schemas, and operational components at different maturity levels. ZERG-HIVE-CORE has a local scheduler implementation with Linux/Windows CI evidence; it is not a complete production swarm platform. The open enterprise development-team operating model is published in OPEN-DISTRIBUTED-AGENT-FABRIC. Hive now records HUMAN/AGENT/SERVICE principal labels and timed/manual cooldown; Worker Kit has a schema-tested capability-evidence lifecycle. Unified cryptographic identity, evidence storage and reviewer authentication, adaptive scheduler, worker execution adapters, social gateways, and multi-host fabric remain unimplemented. Each repository must state its own implementation and test status. No security certification, production readiness, or interoperability claim is implied.
 
 ## Start here
 
